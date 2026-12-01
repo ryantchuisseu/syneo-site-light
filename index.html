@@ -39,7 +39,7 @@
 </header>
 
 <main>
-<section class="hero">
+<section class="hero" id="hero">
   <div class="wrap">
     <div>
       <h1>Connecter les talents, <span>construire le développement.</span></h1>
@@ -82,7 +82,7 @@
       </ul>
       <p style="margin-top:26px"><a class="btn btn-n" href="a-propos.html">En savoir plus</a></p>
     </div>
-    <figure class="figure" style="margin:0">
+    <figure class="figure" id="film" style="margin:0">
       <video src="assets/film.mp4" poster="assets/film-poster.jpg" controls playsinline preload="none"></video>
       <figcaption>Le film SYNEO · 25 secondes</figcaption>
     </figure>
@@ -100,15 +100,23 @@
 <section class="sec alt">
   <div class="wrap">
     <div class="head "><span class="badge">Actualités</span><h2>Les dernières nouvelles</h2><p>Entrepreneuriat, innovation, opportunités et portraits de bâtisseurs.</p></div>
-    <div class="grid g3"><a class="post c-ent" href="#" data-r="ent"><span class="top"></span><div class="body"><span class="cat">Entrepreneuriat</span><h3>Construire son modèle d'affaires : de l'idée à la proposition de valeur</h3><p>Les bases du canevas pour porteurs de projet.</p><span class="meta"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#1B3B6E"/><g fill="#F2701E" stroke="#F2701E" stroke-linecap="round"><circle cx="103" cy="40" r="16" stroke="none"/><path d="M88 62h30a11 11 0 0 1 11 11v57H77V73a11 11 0 0 1 11-11z" stroke="none"/><path d="M94 126l-1 50M113 126l2 50" stroke-width="17"/><path d="M125 74l9 54M81 74l-21 42" stroke-width="11"/></g></svg>Rédaction SYNEO · 04 nov. 2026</span></div></a><a class="post c-inn" href="#" data-r="inn"><span class="top"></span><div class="body"><span class="cat">Innovation</span><h3>Tropicaliser la technologie : concevoir pour le contexte camerounais</h3><p>Passer de consommateur à concepteur de solutions.</p><span class="meta"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#1B3B6E"/><g fill="#F2701E" stroke="#F2701E" stroke-linecap="round"><circle cx="103" cy="40" r="16" stroke="none"/><path d="M88 62h30a11 11 0 0 1 11 11v57H77V73a11 11 0 0 1 11-11z" stroke="none"/><path d="M94 126l-1 50M113 126l2 50" stroke-width="17"/><path d="M125 74l9 54M81 74l-21 42" stroke-width="11"/></g></svg>Rédaction SYNEO · 02 nov. 2026</span></div></a><a class="post c-opp" href="#" data-r="opp"><span class="top"></span><div class="body"><span class="cat">Opportunités</span><h3>Exonérations de 5 ans pour les jeunes entreprises fintech, agritech et etech</h3><p>Qui est éligible et comment en profiter.</p><span class="meta"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#1B3B6E"/><g fill="#F2701E" stroke="#F2701E" stroke-linecap="round"><circle cx="103" cy="40" r="16" stroke="none"/><path d="M88 62h30a11 11 0 0 1 11 11v57H77V73a11 11 0 0 1 11-11z" stroke="none"/><path d="M94 126l-1 50M113 126l2 50" stroke-width="17"/><path d="M125 74l9 54M81 74l-21 42" stroke-width="11"/></g></svg>Rédaction SYNEO · 03 nov. 2026</span></div></a></div>
+    <div class="grid g3" id="home-posts" data-limit="3"><p class="empty">Chargement des actualités…</p></div>
     <div class="more"><a class="btn btn-ghost" href="actualites.html">Toutes les actualités</a></div>
+  </div>
+</section>
+
+<section class="sec" id="gallery" data-limit="8" hidden>
+  <div class="wrap">
+    <div class="head "><span class="badge">En images</span><h2>Nos moments forts</h2><p>Conférences, rencontres et partenariats en photos.</p></div>
+    <div class="gallery" id="gallery-grid"></div>
+    <div class="more"><a class="btn btn-ghost" href="actualites.html#gallery">Voir toute la galerie</a></div>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
     <div class="head "><span class="badge">Ils nous font confiance</span><h2>Nos partenaires</h2><p>Des institutions, des écoles et des entreprises engagées à nos côtés.</p></div>
-    <div class="grid g4"><div class="partner p-inst"><span class="cat">Institutionnel</span><b>MINPOSTEL</b><span>Ministère des Postes et Télécommunications</span></div><div class="partner p-inst"><span class="cat">Institutionnel</span><b>MINESUP</b><span>Ministère de l'Enseignement Supérieur</span></div><div class="partner p-inst"><span class="cat">Institutionnel</span><b>ESSTIC</b><span>École Supérieure des Sciences et Techniques de l'Information et de la Communication</span></div><div class="partner p-inst"><span class="cat">Institutionnel</span><b>ENSPY</b><span>École Nationale Supérieure Polytechnique de Yaoundé</span></div><div class="partner p-tech"><span class="cat">Technique</span><b>Chaire UNESCO Accès TIC</b><span>Partenaire technique</span></div><div class="partner p-tech"><span class="cat">Technique</span><b>Programme AgroPole</b><span>Partenaire technique</span></div><div class="partner p-tech"><span class="cat">Technique</span><b>Néo Industry</b><span>Partenaire technique</span></div><div class="partner p-tech"><span class="cat">Technique</span><b>Bass Technology</b><span>Partenaire technique</span></div></div>
+    <div class="grid g4" id="home-partners" data-limit="8"><p class="empty">Chargement des partenaires…</p></div>
     <div class="more"><a class="btn btn-ghost" href="partenaires.html">Tous nos partenaires</a></div>
   </div>
 </section>

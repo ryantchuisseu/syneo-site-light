@@ -15,32 +15,44 @@ La V1 (`ryantchuisseu/syneo-site-web`) n'est pas modifiée.
 | Film (3,2 Mo) | Lecture automatique | **Chargé au clic** |
 | Contenu | — | **Repris de la V1** (textes, chiffres, équipe, partenaires, paliers) |
 
-Conservé : compte à rebours du 18 novembre, onglets des 6 conférences, filtre des actualités par rubrique,
+Conservé : compte à rebours vers le 18 novembre (il affiche « Terminé » ensuite), onglets des 6 conférences, filtre des actualités par rubrique,
 formulaires qui préparent un message WhatsApp, boutons « Copier », bouton WhatsApp fixe.
 
 ## Fichiers
 
 ```
 index.html          Accueil
-actualites.html     Actualités (filtre par rubrique)
+actualites.html     Actualités (filtre par rubrique) + galerie photo
+article.html        Page d'un article (photo, vidéo YouTube, texte)
 prisme.html         Le programme PRISME (7 étapes + conférences en onglets)
-a-propos.html       Qui sommes-nous (mission, principes, valeurs, équipe)
-partenaires.html    Partenaires + paliers de sponsoring
-contribuer.html     Proposer un contenu (formulaire → WhatsApp)
-contact.html        Contact (formulaire → WhatsApp, coordonnées)
-assets/style.css    Styles communs
-assets/main.js      Scripts communs (menu, compte à rebours, formulaires, onglets, filtre)
-assets/             Logo, favicon, film et son image d'attente
+a-propos.html       Qui sommes-nous
+partenaires.html    Partenaires + offres de sponsoring
+contribuer.html     Proposer un contenu (formulaire vers WhatsApp)
+contact.html        Contact (formulaire vers WhatsApp, coordonnées)
+data/               Le contenu modifiable : articles, galerie, partenaires, équipe, sponsoring, accueil
+assets/img/         Les photos envoyées depuis l'espace d'administration
+assets/             Styles (style.css), scripts (main.js), logo, film
+.pages.yml          Configuration de l'espace d'administration (Pages CMS)
+GUIDE-GESTION.md    Mode d'emploi pour les personnes qui publient
 ```
 
-## À fournir par le client
+## Modifier le contenu sans toucher au code
 
-- **Photos** d'événements ou de l'équipe (le bandeau d'accueil peut en accueillir une, comme sur le site de l'IAC).
-- **Logos** des partenaires (affichés pour l'instant en texte).
-- **Vrais articles** pour la page Actualités (ceux en place sont des exemples).
-- Confirmation des **montants de sponsoring** (5 M à 30 M FCFA).
+Les articles, la galerie, les partenaires, l'équipe et les offres de sponsoring sont des fichiers
+du dossier `data/`. L'espace d'administration **Pages CMS** (https://app.pagescms.org) les modifie
+avec des formulaires, y compris l'envoi de photos et l'ajout de vidéos YouTube.
+Mode d'emploi : [GUIDE-GESTION.md](GUIDE-GESTION.md).
+
+## Tester en local
+
+Le contenu est chargé depuis `data/`, il faut donc un petit serveur (un double-clic sur
+`index.html` n'affiche pas les articles) :
+
+```bash
+python3 -m http.server 8000   # puis http://localhost:8000
+```
 
 ## Voir / mettre en ligne
 
-- Ouvrir `index.html` dans un navigateur (connexion Internet nécessaire pour la police).
+- Voir « Tester en local » ci-dessus (connexion Internet nécessaire pour la police).
 - Vercel, Netlify, GitHub Pages ou hébergeur classique : déposer le dossier tel quel, aucune compilation.

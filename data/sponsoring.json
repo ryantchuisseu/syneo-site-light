@@ -1,0 +1,45 @@
+[
+  {
+    "name": "Partenaire Réseau",
+    "amount": "5 M",
+    "highlight": false,
+    "advantages": [
+      "Logo sur tous les supports",
+      "Présence réseaux sociaux",
+      "Générique de fin de la série",
+      "Capsule exclusive + invitations VIP"
+    ]
+  },
+  {
+    "name": "Partenaire Synergie",
+    "amount": "10 M",
+    "highlight": false,
+    "advantages": [
+      "Avantages Réseau",
+      "Stand à 2 conférences + Forum",
+      "Apparition dans un épisode"
+    ]
+  },
+  {
+    "name": "Partenaire Innovation",
+    "amount": "20 M",
+    "highlight": false,
+    "advantages": [
+      "Avantages Synergie",
+      "Prise de parole en conférence",
+      "Parrainage nommé d'un épisode",
+      "Priorité sur les talents incubés"
+    ]
+  },
+  {
+    "name": "Partenaire Écosystème",
+    "amount": "30 M +",
+    "highlight": true,
+    "advantages": [
+      "Avantages Innovation",
+      "Générique d'ouverture de la saison",
+      "Parrainage d'un axe stratégique",
+      "Partenaire fondateur du film de clôture"
+    ]
+  }
+]

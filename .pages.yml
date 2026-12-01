@@ -1,0 +1,165 @@
+# Configuration de Pages CMS : l'espace d'administration du site SYNEO.
+# Ouvrir https://app.pagescms.org, se connecter avec GitHub, choisir ce dépôt.
+# Voir GUIDE-GESTION.md pour le mode d'emploi.
+
+media:
+  input: assets/img
+  output: /assets/img
+
+content:
+  - name: articles
+    label: Articles (Actualités)
+    type: file
+    path: data/articles.json
+    list: true
+    fields:
+      - name: title
+        label: Titre
+        type: string
+        required: true
+      - name: rubric
+        label: Rubrique
+        type: select
+        required: true
+        options:
+          values:
+            - { value: ent, label: Entrepreneuriat }
+            - { value: inn, label: Innovation }
+            - { value: opp, label: Opportunités }
+            - { value: bat, label: Les Bâtisseurs }
+      - name: date
+        label: Date de publication
+        type: date
+        description: Les articles les plus récents s'affichent en premier.
+      - name: date_label
+        label: Mention à la place de la date (facultatif)
+        type: string
+        description: Utilisée seulement si la date est vide. Exemple, « Bientôt ».
+      - name: summary
+        label: Résumé (1 ou 2 phrases)
+        type: text
+      - name: image
+        label: Photo de l'article
+        type: image
+        description: Photo en JPG, moins de 500 Ko de préférence.
+      - name: video
+        label: Lien de la vidéo (YouTube)
+        type: string
+        description: Collez l'adresse de la vidéo YouTube. Elle s'affichera dans l'article.
+      - name: body
+        label: Texte de l'article
+        type: text
+        description: Laissez une ligne vide entre deux paragraphes.
+      - name: link
+        label: Lien personnalisé (facultatif)
+        type: string
+        description: Si rempli, la carte ouvre ce lien au lieu de la page de l'article.
+
+  - name: galerie
+    label: Galerie photo
+    type: file
+    path: data/galerie.json
+    list: true
+    fields:
+      - name: title
+        label: Légende
+        type: string
+        required: true
+      - name: image
+        label: Photo
+        type: image
+        required: true
+      - name: category
+        label: Catégorie (facultatif)
+        type: string
+        description: Exemple, Événements, Partenariats, Médias.
+      - name: date
+        label: Date
+        type: date
+
+  - name: partenaires
+    label: Partenaires
+    type: file
+    path: data/partenaires.json
+    list: true
+    fields:
+      - name: name
+        label: Nom
+        type: string
+        required: true
+      - name: category
+        label: Catégorie
+        type: select
+        required: true
+        options:
+          values:
+            - { value: inst, label: Institutionnel }
+            - { value: tech, label: Technique }
+            - { value: prod, label: Production }
+      - name: description
+        label: Description courte
+        type: string
+      - name: logo
+        label: Logo
+        type: image
+      - name: link
+        label: Site web (facultatif)
+        type: string
+
+  - name: equipe
+    label: Équipe
+    type: file
+    path: data/equipe.json
+    list: true
+    fields:
+      - name: name
+        label: Nom complet
+        type: string
+        required: true
+      - name: role
+        label: Fonction
+        type: string
+      - name: photo
+        label: Photo (facultatif)
+        type: image
+        description: Sans photo, les initiales s'affichent.
+
+  - name: sponsoring
+    label: Offres de sponsoring
+    type: file
+    path: data/sponsoring.json
+    list: true
+    fields:
+      - name: name
+        label: Nom de l'offre
+        type: string
+        required: true
+      - name: amount
+        label: Montant (en FCFA)
+        type: string
+        description: Exemple, « 5 M » ou « 30 M + ».
+      - name: highlight
+        label: Mettre en avant
+        type: boolean
+      - name: advantages
+        label: Avantages
+        type: string
+        list: true
+
+  - name: site
+    label: Accueil (photo et vidéo)
+    type: file
+    path: data/site.json
+    fields:
+      - name: hero_image
+        label: Photo du bandeau d'accueil (facultatif)
+        type: image
+        description: Photo large, en paysage. Sans photo, le fond bleu reste.
+      - name: film_youtube
+        label: Lien YouTube de la vidéo de présentation (facultatif)
+        type: string
+        description: Remplace le film de l'accueil. Vide, le film actuel est conservé.
+
+settings:
+  content:
+    merge: true

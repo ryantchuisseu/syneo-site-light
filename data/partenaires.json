@@ -1,0 +1,86 @@
+[
+  {
+    "name": "MINPOSTEL",
+    "category": "inst",
+    "description": "Ministère des Postes et Télécommunications",
+    "logo": "",
+    "link": ""
+  },
+  {
+    "name": "MINESUP",
+    "category": "inst",
+    "description": "Ministère de l'Enseignement Supérieur",
+    "logo": "",
+    "link": ""
+  },
+  {
+    "name": "ESSTIC",
+    "category": "inst",
+    "description": "École Supérieure des Sciences et Techniques de l'Information et de la Communication",
+    "logo": "",
+    "link": ""
+  },
+  {
+    "name": "ENSPY",
+    "category": "inst",
+    "description": "École Nationale Supérieure Polytechnique de Yaoundé",
+    "logo": "",
+    "link": ""
+  },
+  {
+    "name": "Chaire UNESCO Accès TIC",
+    "category": "tech",
+    "description": "Partenaire technique",
+    "logo": "",
+    "link": ""
+  },
+  {
+    "name": "Programme AgroPole",
+    "category": "tech",
+    "description": "Partenaire technique",
+    "logo": "",
+    "link": ""
+  },
+  {
+    "name": "Néo Industry",
+    "category": "tech",
+    "description": "Partenaire technique",
+    "logo": "",
+    "link": ""
+  },
+  {
+    "name": "Bass Technology",
+    "category": "tech",
+    "description": "Partenaire technique",
+    "logo": "",
+    "link": ""
+  },
+  {
+    "name": "IAC",
+    "category": "tech",
+    "description": "Intelligence Artificielle Cameroun",
+    "logo": "",
+    "link": ""
+  },
+  {
+    "name": "MY LAB Production",
+    "category": "prod",
+    "description": "Production audiovisuelle",
+    "logo": "",
+    "link": ""
+  },
+  {
+    "name": "CAMIGRA",
+    "category": "prod",
+    "description": "Production",
+    "logo": "",
+    "link": ""
+  },
+  {
+    "name": "TIIANA",
+    "category": "prod",
+    "description": "Production",
+    "logo": "",
+    "link": ""
+  }
+]
